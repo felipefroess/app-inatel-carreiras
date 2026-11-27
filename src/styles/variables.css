@@ -1,0 +1,66 @@
+:root {
+  /* Identidade Visual Inatel */
+  --inatel-blue-900: #002D52;
+  --inatel-blue-800: #003E70;
+  --inatel-blue-700: #004F8C;
+  --inatel-blue-primary: #005696;
+  --inatel-blue-hover: #004375;
+  --inatel-blue-light: #EBF3FA;
+  --inatel-blue-subtle: #F0F6FC;
+
+  /* Cores de Apoio e Feedback */
+  --color-success-bg: #E8F5E9;
+  --color-success-text: #1B5E20;
+  --color-success-border: #A5D6A7;
+  --color-warning-bg: #FFF8E1;
+  --color-warning-text: #B78103;
+  --color-info-bg: #E1F5FE;
+  --color-info-text: #0277BD;
+  --color-danger-bg: #FFEBEE;
+  --color-danger-text: #C62828;
+
+  /* Neutros e Superfícies */
+  --bg-app: #F4F6F9;
+  --bg-surface: #FFFFFF;
+  --bg-surface-elevated: #FFFFFF;
+  --border-subtle: #E2E8F0;
+  --border-medium: #CBD5E1;
+  --text-primary: #1E293B;
+  --text-secondary: #64748B;
+  --text-muted: #94A3B8;
+  --text-white: #FFFFFF;
+
+  /* Tipografia */
+  --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-size-xs: 0.75rem;    /* 12px */
+  --font-size-sm: 0.8125rem;  /* 13px */
+  --font-size-base: 0.875rem; /* 14px */
+  --font-size-md: 1rem;       /* 16px */
+  --font-size-lg: 1.125rem;   /* 18px */
+  --font-size-xl: 1.25rem;    /* 20px */
+  --font-size-2xl: 1.5rem;    /* 24px */
+
+  /* Espaçamentos e Raios */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 20px;
+  --spacing-2xl: 24px;
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* Sombras */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.08), 0 2px 4px -1px rgba(0, 0, 0, 0.04);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-modal: 0 20px 25px -5px rgba(0, 0, 0, 0.2), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+
+  /* Transições */
+  --transition-fast: 0.15s ease-in-out;
+  --transition-normal: 0.25s ease-in-out;
+}

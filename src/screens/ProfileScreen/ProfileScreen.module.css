@@ -1,0 +1,218 @@
+.container {
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.profileHeaderCard {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 18px 16px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.avatarLarge {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--inatel-blue-900) 0%, var(--inatel-blue-primary) 100%);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  font-weight: 800;
+  box-shadow: 0 4px 8px rgba(0, 86, 150, 0.25);
+  flex-shrink: 0;
+}
+
+.profileBio {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.studentName {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--inatel-blue-900);
+}
+
+.studentCourse {
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+}
+
+.academicChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.chip {
+  background-color: var(--inatel-blue-light);
+  color: var(--inatel-blue-primary);
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: var(--radius-xs);
+}
+
+.sectionCard {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sectionTitleRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.sectionIcon {
+  color: var(--inatel-blue-primary);
+}
+
+.sectionTitle {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--inatel-blue-900);
+}
+
+.resumeBox {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  background-color: var(--bg-app);
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-sm);
+}
+
+.resumeInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.resumeName {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.resumeMeta {
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+}
+
+.downloadBtn {
+  color: var(--inatel-blue-primary);
+  padding: 6px;
+  border-radius: var(--radius-xs);
+  transition: background-color var(--transition-fast);
+}
+
+.downloadBtn:hover {
+  background-color: #E2E8F0;
+}
+
+.skillsArea {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.skillsTitle {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.skillsGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.skillBadge {
+  background-color: #F1F5F9;
+  border: 1px solid var(--border-medium);
+  color: var(--text-primary);
+  font-size: 0.72rem;
+  font-weight: 500;
+  padding: 3px 8px;
+  border-radius: var(--radius-xs);
+}
+
+.dataGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.8125rem;
+}
+
+.dataItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 0;
+  border-bottom: 1px dashed var(--border-subtle);
+}
+
+.dataLabel {
+  color: var(--text-secondary);
+}
+
+.dataValue {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.statusActive {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #16A34A;
+  font-weight: 700;
+  font-size: 0.75rem;
+}
+
+.umlNote {
+  background-color: #F8FAFC;
+  border: 1px solid #CBD5E1;
+  border-radius: var(--radius-sm);
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.umlTag {
+  background-color: #475569;
+  color: #FFFFFF;
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: var(--radius-xs);
+  white-space: nowrap;
+}
+
+.umlText {
+  font-size: 0.72rem;
+  color: #334155;
+}

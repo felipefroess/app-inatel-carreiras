@@ -1,0 +1,62 @@
+.bottomNavContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: var(--bg-surface);
+  border-top: 1px solid var(--border-subtle);
+  padding: 6px 10px 10px 10px;
+  position: sticky;
+  bottom: 0;
+  z-index: 40;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.navButton {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 6px 4px;
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  transition: all var(--transition-fast);
+  min-height: 48px;
+}
+
+.navButton:hover {
+  color: var(--inatel-blue-primary);
+  background-color: var(--inatel-blue-subtle);
+}
+
+.navButtonActive {
+  color: var(--inatel-blue-primary);
+  font-weight: 600;
+}
+
+.iconWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.badge {
+  position: absolute;
+  top: -4px;
+  right: -8px;
+  background-color: #2563EB;
+  color: #FFFFFF;
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 1px 5px;
+  border-radius: var(--radius-full);
+  min-width: 16px;
+  text-align: center;
+}
+
+.navLabel {
+  font-size: 0.72rem;
+  letter-spacing: -0.1px;
+}

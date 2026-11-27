@@ -1,0 +1,449 @@
+.container {
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.topNavigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 4px;
+}
+
+.backButton {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--inatel-blue-primary);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  background-color: var(--inatel-blue-light);
+  transition: background-color var(--transition-fast);
+}
+
+.backButton:hover {
+  background-color: #DBEAFE;
+}
+
+.screenTitle {
+  font-size: 0.9375rem;
+  font-weight: 800;
+  color: var(--inatel-blue-900);
+  letter-spacing: 0.5px;
+}
+
+.rightPlaceholder {
+  width: 50px;
+}
+
+/* Campo de Busca */
+.searchWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 12px;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 10px 36px 10px 38px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-medium);
+  background-color: var(--bg-surface);
+  font-size: 0.84rem;
+  color: var(--text-primary);
+  outline: none;
+  transition: all var(--transition-fast);
+  box-shadow: var(--shadow-sm);
+}
+
+.searchInput:focus {
+  border-color: var(--inatel-blue-primary);
+  box-shadow: 0 0 0 3px rgba(0, 86, 150, 0.15);
+}
+
+.clearButton {
+  position: absolute;
+  right: 10px;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  border-radius: 50%;
+}
+
+.clearButton:hover {
+  background-color: var(--border-subtle);
+  color: var(--text-primary);
+}
+
+/* Filtros em Chips */
+.filtersSection {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.chipsScroll {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 2px;
+  scrollbar-width: none;
+}
+
+.chipsScroll::-webkit-scrollbar {
+  display: none;
+}
+
+.filterChipActive {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background-color: var(--inatel-blue-primary);
+  color: #FFFFFF;
+  padding: 6px 10px;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 500;
+  white-space: nowrap;
+  box-shadow: var(--shadow-sm);
+  transition: background-color var(--transition-fast);
+}
+
+.filterChipActive:hover {
+  background-color: var(--inatel-blue-hover);
+}
+
+.filterChipToggle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-medium);
+  color: var(--text-secondary);
+  padding: 6px 12px;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: all var(--transition-fast);
+}
+
+.filterChipToggle:hover {
+  border-color: var(--inatel-blue-primary);
+  color: var(--inatel-blue-primary);
+}
+
+.filterChipToggleActive {
+  background-color: var(--inatel-blue-light);
+  border-color: var(--inatel-blue-primary);
+  color: var(--inatel-blue-primary);
+}
+
+/* Painel de mais filtros */
+.expandedFilterPanel {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 12px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.filterGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.filterLabel {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.regimeOptions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.regimeBtn {
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--border-medium);
+  background-color: #FFFFFF;
+  color: var(--text-primary);
+  transition: all var(--transition-fast);
+}
+
+.regimeBtnSelected {
+  background-color: var(--inatel-blue-900);
+  color: #FFFFFF;
+  border-color: var(--inatel-blue-900);
+}
+
+.filterActions {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 4px;
+}
+
+.resetFiltersBtn {
+  font-size: 0.72rem;
+  color: var(--inatel-blue-primary);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+/* Resultados Count */
+.resultsCountBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2px 2px;
+}
+
+.resultsCountText {
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+}
+
+.badgeConvenio {
+  font-size: 0.68rem;
+  font-weight: 600;
+  background-color: #E0E7FF;
+  color: #3730A3;
+  padding: 2px 8px;
+  border-radius: var(--radius-xs);
+}
+
+/* Cards de Vagas */
+.jobsList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.jobCard {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.jobCard:hover {
+  border-color: var(--inatel-blue-primary);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.jobCardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.jobTitleWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.jobTitle {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--inatel-blue-900);
+  line-height: 1.25;
+}
+
+.companyName {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+/* Selos */
+.seloInatel {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background-color: #DCFCE7;
+  color: #166534;
+  border: 1px solid #BBF7D0;
+  padding: 3px 8px;
+  border-radius: var(--radius-full);
+  font-size: 0.7rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.seloParceira {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background-color: #E0F2FE;
+  color: #0369A1;
+  border: 1px solid #BAE6FD;
+  padding: 3px 8px;
+  border-radius: var(--radius-full);
+  font-size: 0.7rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.jobDetailsRow {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.jobDetailItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.detailIcon {
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.jobCompensationRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 4px;
+  border-top: 1px dashed var(--border-subtle);
+}
+
+.salaryBadge {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #059669;
+}
+
+.regimeTag {
+  font-size: 0.7rem;
+  background-color: var(--bg-app);
+  color: var(--text-secondary);
+  padding: 2px 8px;
+  border-radius: var(--radius-xs);
+  font-weight: 500;
+}
+
+.cardActions {
+  margin-top: 2px;
+}
+
+.viewDetailsBtn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background-color: var(--inatel-blue-light);
+  color: var(--inatel-blue-primary);
+  border: 1px solid rgba(0, 86, 150, 0.2);
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  transition: all var(--transition-fast);
+}
+
+.viewDetailsBtn:hover {
+  background-color: var(--inatel-blue-primary);
+  color: #FFFFFF;
+}
+
+/* Empty State */
+.emptyState {
+  background-color: var(--bg-surface);
+  border: 1px dashed var(--border-medium);
+  border-radius: var(--radius-md);
+  padding: 24px 16px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.emptyTitle {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.emptySubtitle {
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+  max-width: 280px;
+}
+
+.resetSearchBtn {
+  margin-top: 6px;
+  background-color: var(--inatel-blue-primary);
+  color: #FFFFFF;
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+/* HTA Tip */
+.htaTip {
+  background-color: #FEF9C3;
+  border: 1px solid #FDE047;
+  border-radius: var(--radius-sm);
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.htaTipBadge {
+  background-color: #CA8A04;
+  color: #FFFFFF;
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: var(--radius-xs);
+  white-space: nowrap;
+}
+
+.htaTipText {
+  font-size: 0.75rem;
+  color: #713F12;
+}

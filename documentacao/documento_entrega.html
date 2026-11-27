@@ -1,0 +1,1335 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Entrega App Inatel - Mercado de Trabalho | Felipe Fróes Pereira</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+    @page {
+      size: 338.67mm 190.5mm; /* 16:9 Widescreen (13.333in x 7.5in) */
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: #1E293B;
+      background-color: #FFFFFF;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .slide {
+      width: 338.67mm;
+      height: 190.5mm;
+      padding: 14mm 18mm 12mm 18mm;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      background: #FFFFFF;
+      page-break-after: always;
+    }
+
+    .slide:last-child {
+      page-break-after: auto;
+    }
+
+    /* ==================== CABEÇALHO DOS SLIDES 2-5 ==================== */
+    .slide-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      border-bottom: 2.5px solid #003865;
+      padding-bottom: 4mm;
+      margin-bottom: 6mm;
+    }
+
+    .slide-header-left {
+      display: flex;
+      flex-direction: column;
+      gap: 1mm;
+    }
+
+    .slide-kicker {
+      font-size: 8.5pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #005696;
+    }
+
+    .slide-title {
+      font-size: 22pt;
+      font-weight: 800;
+      color: #0F172A;
+      letter-spacing: -0.4px;
+      line-height: 1.1;
+    }
+
+    .slide-coherence {
+      font-size: 9pt;
+      color: #64748B;
+      font-weight: 500;
+    }
+
+    .slide-badge {
+      background: #EBF3FA;
+      color: #003865;
+      border: 1px solid #BFDBFE;
+      padding: 2mm 4mm;
+      border-radius: 5px;
+      font-size: 8.5pt;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .slide-footer {
+      margin-top: auto;
+      padding-top: 3mm;
+      border-top: 1px solid #E2E8F0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 8pt;
+      color: #64748B;
+    }
+
+    /* ==================== SLIDE 1: CAPA + MOCKUP ==================== */
+    .cover-layout {
+      display: grid;
+      grid-template-columns: 1.35fr 0.9fr;
+      gap: 14mm;
+      height: 100%;
+      align-items: center;
+    }
+
+    .cover-left {
+      display: flex;
+      flex-direction: column;
+      gap: 5.5mm;
+    }
+
+    .student-block {
+      border-left: 4px solid #003865;
+      padding-left: 5mm;
+    }
+
+    .student-label {
+      font-size: 9.5pt;
+      font-weight: 600;
+      color: #64748B;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+    }
+
+    .student-name-big {
+      font-size: 20pt;
+      font-weight: 800;
+      color: #0F172A;
+      line-height: 1.15;
+      margin-bottom: 1.5mm;
+    }
+
+    .student-matricula {
+      font-size: 13pt;
+      font-weight: 700;
+      color: #003865;
+    }
+
+    .cover-justification {
+      font-size: 11.5pt;
+      line-height: 1.55;
+      color: #1E293B;
+    }
+
+    .cover-justification strong {
+      color: #003865;
+    }
+
+    .cover-link-box {
+      background: #F0F6FC;
+      border: 1.5px solid #005696;
+      border-radius: 8px;
+      padding: 3.5mm 5mm;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5mm;
+    }
+
+    .cover-link-label {
+      font-size: 8.5pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #005696;
+      letter-spacing: 0.5px;
+    }
+
+    .cover-link-url {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5pt;
+      font-weight: 600;
+      color: #003865;
+      text-decoration: none;
+    }
+
+    .attention-box {
+      background: #F8FAFC;
+      border: 1px solid #CBD5E1;
+      border-radius: 8px;
+      padding: 3.5mm 5mm;
+      font-size: 8.8pt;
+      line-height: 1.48;
+      color: #334155;
+    }
+
+    .attention-box strong {
+      color: #0F172A;
+    }
+
+    /* Mockup de Smartphone (Slide 1) */
+    .cover-right {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100%;
+    }
+
+    .phone-mockup {
+      width: 76mm;
+      height: 154mm;
+      background: #1E293B;
+      border-radius: 11mm;
+      padding: 3.2mm;
+      box-shadow: 0 14px 34px rgba(15, 23, 42, 0.25), 0 4px 10px rgba(15, 23, 42, 0.14);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .phone-screen {
+      background: #F4F7FA;
+      border-radius: 8.2mm;
+      flex: 1;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      border: 1px solid #334155;
+    }
+
+    .phone-notch {
+      height: 5.5mm;
+      background: #003865;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 4mm;
+      color: #FFFFFF;
+      font-size: 6.5pt;
+      font-weight: 600;
+    }
+
+    .phone-camera {
+      width: 2.2mm;
+      height: 2.2mm;
+      background: #0F172A;
+      border-radius: 50%;
+      border: 0.4mm solid #475569;
+    }
+
+    .app-topbar {
+      background: linear-gradient(135deg, #003865 0%, #005696 100%);
+      color: #FFFFFF;
+      padding: 3mm 3.5mm 3.5mm 3.5mm;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5mm;
+    }
+
+    .app-topbar-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 8.5pt;
+      font-weight: 800;
+    }
+
+    .app-topbar-sub {
+      font-size: 6.8pt;
+      color: #BFDBFE;
+      font-weight: 500;
+    }
+
+    .app-body {
+      padding: 3mm;
+      display: flex;
+      flex-direction: column;
+      gap: 2.5mm;
+      flex: 1;
+    }
+
+    .app-search {
+      background: #FFFFFF;
+      border: 1px solid #CBD5E1;
+      border-radius: 5px;
+      padding: 1.8mm 2.5mm;
+      font-size: 7pt;
+      color: #64748B;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .app-chips {
+      display: flex;
+      gap: 1.5mm;
+    }
+
+    .app-chip {
+      background: #005696;
+      color: #FFFFFF;
+      font-size: 6.2pt;
+      font-weight: 600;
+      padding: 1mm 2.2mm;
+      border-radius: 10px;
+    }
+
+    .app-chip-outline {
+      background: #FFFFFF;
+      color: #005696;
+      border: 1px solid #005696;
+      font-size: 6.2pt;
+      font-weight: 600;
+      padding: 1mm 2.2mm;
+      border-radius: 10px;
+    }
+
+    .app-job-card {
+      background: #FFFFFF;
+      border: 1px solid #CBD5E1;
+      border-left: 3px solid #005696;
+      border-radius: 6px;
+      padding: 2.5mm;
+      display: flex;
+      flex-direction: column;
+      gap: 1.2mm;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    }
+
+    .app-job-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .app-job-title {
+      font-size: 8pt;
+      font-weight: 800;
+      color: #0F172A;
+    }
+
+    .app-selo {
+      background: #DCFCE7;
+      color: #166534;
+      font-size: 5.8pt;
+      font-weight: 700;
+      padding: 0.6mm 1.6mm;
+      border-radius: 3px;
+    }
+
+    .app-job-meta {
+      font-size: 6.5pt;
+      color: #475569;
+    }
+
+    .app-job-tags {
+      display: flex;
+      gap: 1.2mm;
+      margin-top: 0.5mm;
+    }
+
+    .app-tag {
+      background: #EBF3FA;
+      color: #003865;
+      font-size: 5.8pt;
+      font-weight: 600;
+      padding: 0.5mm 1.5mm;
+      border-radius: 3px;
+    }
+
+    .app-btn-primary {
+      background: #003865;
+      color: #FFFFFF;
+      font-size: 6.8pt;
+      font-weight: 700;
+      text-align: center;
+      padding: 1.6mm;
+      border-radius: 4px;
+      margin-top: 1mm;
+    }
+
+    .app-stepper-preview {
+      background: #FFFFFF;
+      border: 1px solid #CBD5E1;
+      border-radius: 6px;
+      padding: 2mm 2.5mm;
+    }
+
+    .app-stepper-title {
+      font-size: 6.5pt;
+      font-weight: 700;
+      color: #003865;
+      margin-bottom: 1.5mm;
+    }
+
+    .app-stepper-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 5.5pt;
+      color: #475569;
+      font-weight: 600;
+    }
+
+    .step-dot {
+      width: 3.2mm;
+      height: 3.2mm;
+      border-radius: 50%;
+      background: #005696;
+      color: #FFFFFF;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 5pt;
+      margin: 0 auto 0.6mm auto;
+    }
+
+    .step-dot-pending {
+      background: #E2E8F0;
+      color: #64748B;
+    }
+
+    .app-bottom-nav {
+      margin-top: auto;
+      background: #FFFFFF;
+      border-top: 1px solid #CBD5E1;
+      padding: 2mm 1mm;
+      display: flex;
+      justify-content: space-around;
+      font-size: 6pt;
+      font-weight: 600;
+      color: #64748B;
+    }
+
+    .app-bottom-nav .active {
+      color: #003865;
+      font-weight: 800;
+    }
+
+    /* ==================== SLIDE 2: USER STORY ==================== */
+    .us-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 8mm;
+      flex: 1;
+      align-items: stretch;
+    }
+
+    .us-left {
+      display: flex;
+      flex-direction: column;
+      gap: 5mm;
+    }
+
+    .quote-card {
+      background: #F8FAFC;
+      border: 1px solid #CBD5E1;
+      border-left: 5px solid #003865;
+      padding: 5.5mm 6.5mm;
+      border-radius: 0 8px 8px 0;
+    }
+
+    .quote-label {
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #005696;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      margin-bottom: 2.5mm;
+    }
+
+    .quote-text {
+      font-size: 13pt;
+      line-height: 1.55;
+      color: #0F172A;
+      font-style: italic;
+    }
+
+    .quote-text strong {
+      color: #003865;
+      font-style: normal;
+    }
+
+    .context-card {
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      border-radius: 8px;
+      padding: 4.5mm 5.5mm;
+    }
+
+    .card-heading {
+      font-size: 10pt;
+      font-weight: 800;
+      color: #003865;
+      margin-bottom: 2.5mm;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+
+    .context-card p {
+      font-size: 9.8pt;
+      line-height: 1.5;
+      color: #334155;
+    }
+
+    .us-right {
+      display: flex;
+      flex-direction: column;
+      gap: 4mm;
+    }
+
+    .persona-box {
+      background: linear-gradient(135deg, #003865 0%, #005696 100%);
+      color: #FFFFFF;
+      border-radius: 8px;
+      padding: 4.5mm 5mm;
+    }
+
+    .persona-box h3 {
+      font-size: 11pt;
+      font-weight: 800;
+      margin-bottom: 1.5mm;
+    }
+
+    .persona-box p {
+      font-size: 9pt;
+      color: #E2E8F0;
+      line-height: 1.45;
+    }
+
+    .mapping-list {
+      display: flex;
+      flex-direction: column;
+      gap: 2.5mm;
+      flex: 1;
+    }
+
+    .mapping-item {
+      background: #F8FAFC;
+      border: 1px solid #CBD5E1;
+      border-radius: 6px;
+      padding: 2.5mm 3.5mm;
+      font-size: 8.8pt;
+      line-height: 1.4;
+      color: #334155;
+    }
+
+    .mapping-item strong {
+      color: #003865;
+    }
+
+    /* ==================== SLIDE 3: ANÁLISE DA TAREFA (HTA) ==================== */
+    .hta-goal-banner {
+      background: #003865;
+      color: #FFFFFF;
+      text-align: center;
+      padding: 3mm;
+      border-radius: 6px;
+      font-size: 11pt;
+      font-weight: 800;
+      margin-bottom: 5mm;
+      letter-spacing: 0.2px;
+    }
+
+    .hta-4cols {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 4.5mm;
+      flex: 1;
+      margin-bottom: 5mm;
+    }
+
+    .hta-col {
+      border: 1.5px solid #CBD5E1;
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      background: #FFFFFF;
+    }
+
+    .hta-col-head {
+      background: #EBF3FA;
+      border-bottom: 1.5px solid #CBD5E1;
+      padding: 3mm 3.5mm;
+      font-size: 9.5pt;
+      font-weight: 800;
+      color: #003865;
+    }
+
+    .hta-col-body {
+      padding: 3.5mm;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 3mm;
+    }
+
+    .hta-steps {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 2.5mm;
+      font-size: 9pt;
+      line-height: 1.4;
+      color: #334155;
+    }
+
+    .hta-steps li {
+      padding-left: 3.5mm;
+      position: relative;
+    }
+
+    .hta-steps li::before {
+      content: "•";
+      color: #005696;
+      font-weight: 800;
+      position: absolute;
+      left: 0;
+    }
+
+    .hta-screen-tag {
+      background: #F1F5F9;
+      border: 1px solid #CBD5E1;
+      color: #003865;
+      font-size: 7.8pt;
+      font-weight: 700;
+      padding: 1.5mm 2.5mm;
+      border-radius: 4px;
+      text-align: center;
+    }
+
+    .hta-plan-banner {
+      background: #FFFBEB;
+      border: 1.5px solid #FCD34D;
+      border-radius: 6px;
+      padding: 3.5mm 5mm;
+      font-size: 9.2pt;
+      color: #78350F;
+      line-height: 1.45;
+    }
+
+    /* ==================== SLIDE 4: FLUXO DE INFORMAÇÃO (UML) ==================== */
+    .uml-layout {
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 6mm;
+      flex: 1;
+      align-items: stretch;
+    }
+
+    .uml-diagram-box {
+      border: 1.5px solid #CBD5E1;
+      border-radius: 8px;
+      background: #FFFFFF;
+      padding: 3mm;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .uml-svg {
+      width: 100%;
+      height: auto;
+      max-height: 130mm;
+    }
+
+    .flow-phases {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 2.8mm;
+    }
+
+    .flow-card {
+      border-left: 4px solid #005696;
+      background: #F8FAFC;
+      border-top: 1px solid #E2E8F0;
+      border-right: 1px solid #E2E8F0;
+      border-bottom: 1px solid #E2E8F0;
+      padding: 2.8mm 3.5mm;
+      border-radius: 0 6px 6px 0;
+      font-size: 8.5pt;
+      line-height: 1.42;
+      color: #334155;
+    }
+
+    .flow-card-title {
+      font-weight: 800;
+      color: #003865;
+      font-size: 9pt;
+      margin-bottom: 1mm;
+    }
+
+    .code-method {
+      font-family: 'JetBrains Mono', monospace;
+      color: #0369A1;
+      background: #E0F2FE;
+      padding: 0.4mm 1.4mm;
+      border-radius: 3px;
+      font-size: 7.8pt;
+    }
+
+    /* ==================== SLIDE 5: WIREFRAME ==================== */
+    .wf-5cols {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 4mm;
+      flex: 1;
+      margin-bottom: 4mm;
+    }
+
+    .wf-phone {
+      border: 1.8px solid #003865;
+      border-radius: 10px;
+      padding: 2.5mm;
+      background: #FFFFFF;
+      display: flex;
+      flex-direction: column;
+      gap: 2mm;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.07);
+    }
+
+    .wf-top {
+      background: #003865;
+      color: #FFFFFF;
+      padding: 1.5mm 2mm;
+      font-size: 7.2pt;
+      font-weight: 700;
+      border-radius: 4px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .wf-label {
+      font-size: 7.8pt;
+      font-weight: 800;
+      color: #003865;
+      border-bottom: 1px solid #CBD5E1;
+      padding-bottom: 1mm;
+    }
+
+    .wf-box {
+      border: 1px dashed #94A3B8;
+      background: #F8FAFC;
+      padding: 1.8mm;
+      border-radius: 4px;
+      font-size: 7pt;
+      line-height: 1.35;
+      color: #334155;
+    }
+
+    .wf-box-highlight {
+      border: 1.2px solid #005696;
+      background: #EBF3FA;
+      padding: 1.8mm;
+      border-radius: 4px;
+      font-size: 7pt;
+      line-height: 1.35;
+      color: #0F172A;
+    }
+
+    .wf-cta {
+      background: #003865;
+      color: #FFFFFF;
+      font-size: 6.8pt;
+      font-weight: 700;
+      text-align: center;
+      padding: 1.5mm;
+      border-radius: 3px;
+      margin-top: 1mm;
+    }
+
+    .wf-cta-sec {
+      background: #EBF3FA;
+      color: #003865;
+      border: 1px solid #005696;
+      font-size: 6.5pt;
+      font-weight: 700;
+      text-align: center;
+      padding: 1.2mm;
+      border-radius: 3px;
+      margin-top: 1mm;
+    }
+
+    .wf-nav {
+      margin-top: auto;
+      border-top: 1px solid #CBD5E1;
+      padding-top: 1.5mm;
+      display: flex;
+      justify-content: space-around;
+      font-size: 6.2pt;
+      color: #64748B;
+      font-weight: 600;
+    }
+
+    .wf-nav .active {
+      color: #003865;
+      font-weight: 800;
+    }
+
+    .ihc-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 3.5mm;
+      background: #F8FAFC;
+      border: 1px solid #CBD5E1;
+      border-radius: 6px;
+      padding: 2.5mm 3.5mm;
+    }
+
+    .ihc-pill {
+      font-size: 7.8pt;
+      line-height: 1.35;
+      color: #334155;
+    }
+
+    .ihc-pill strong {
+      color: #003865;
+      display: block;
+      font-size: 8pt;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== PÁGINA 1: CAPA + TELA DO PROJETO ==================== -->
+  <section class="slide">
+    <div class="cover-layout">
+      <div class="cover-left">
+        <div class="student-block">
+          <div class="student-label">App do Inatel • Nova Funcionalidade: Mercado de Trabalho</div>
+          <h1 class="student-name-big">Felipe Fróes Pereira</h1>
+          <div class="student-matricula">Matrícula: 566 &nbsp;•&nbsp; Engenharia de Software (GES)</div>
+        </div>
+
+        <p class="cover-justification">
+          <strong>Justificativa e Funcionamento:</strong> Estudantes como a persona Felipe (4º período de GES) perdem horas buscando o primeiro estágio em sites externos sem garantia de convênio curricular. A nova funcionalidade <strong>Mercado de Trabalho</strong> integra o App do Inatel ao NESP e centros de P&D (como o ICC), permitindo filtrar vagas homologadas pelo curso, consultar requisitos, candidatar-se em segundos usando o currículo salvo e matrícula vinculada ao SIGA, e acompanhar o status em tempo real.
+        </p>
+
+        <div class="cover-link-box">
+          <span class="cover-link-label">Link para o Projeto (GitHub Pages)</span>
+          <a class="cover-link-url" href="https://felipefroes.github.io/app-inatel-carreiras" target="_blank">
+            https://felipefroes.github.io/app-inatel-carreiras
+          </a>
+        </div>
+
+        <div class="attention-box">
+          <strong>Atenção aos requisitos atendidos:</strong><br>
+          <strong>a)</strong> Experiência completa ponta a ponta em 5 telas interativas (Home &rarr; Mural &rarr; Detalhes &rarr; Candidatura &rarr; Acompanhamento);<br>
+          <strong>b)</strong> Simulação de busca em tempo real, chips de filtro dinâmicos, seleção/upload de currículo PDF e feedback assíncrono com atualização imediata do pipeline;<br>
+          <strong>c)</strong> Grid responsivo mobile-first, paleta oficial Inatel (<code>#003865</code> / <code>#005696</code>), ícones vetoriais e transições suaves.
+        </div>
+      </div>
+
+      <div class="cover-right">
+        <div class="phone-mockup">
+          <div class="phone-screen">
+            <div class="phone-notch">
+              <span>9:41</span>
+              <div class="phone-camera"></div>
+              <span>5G 100%</span>
+            </div>
+
+            <div class="app-topbar">
+              <div class="app-topbar-row">
+                <span>&larr; Mercado de Trabalho</span>
+                <span>🔔</span>
+              </div>
+              <div class="app-topbar-sub">Felipe Fróes • Mat. 566 • GES</div>
+            </div>
+
+            <div class="app-body">
+              <div class="app-search">
+                <span>🔍 Buscar cargo ou tecnologia...</span>
+                <span>✕</span>
+              </div>
+
+              <div class="app-chips">
+                <span class="app-chip">Estágio ✕</span>
+                <span class="app-chip">Curso: GES ✕</span>
+                <span class="app-chip-outline">+ Filtros</span>
+              </div>
+
+              <div class="app-job-card">
+                <div class="app-job-top">
+                  <span class="app-job-title">Estágio Dev Front-end</span>
+                  <span class="app-selo">Inatel Selo ✓</span>
+                </div>
+                <div class="app-job-meta">ICC • Convênio NESP Ativo • R$ 1.800,00</div>
+                <div class="app-job-tags">
+                  <span class="app-tag">React</span>
+                  <span class="app-tag">HTML5/CSS3</span>
+                  <span class="app-tag">IHC</span>
+                </div>
+                <div class="app-btn-primary">CANDIDATAR-SE AGORA</div>
+              </div>
+
+              <div class="app-job-card" style="border-left-color: #0088CC;">
+                <div class="app-job-top">
+                  <span class="app-job-title">Estágio QA & Automação</span>
+                  <span class="app-selo">Parceira ✓</span>
+                </div>
+                <div class="app-job-meta">Leucotron • Santa Rita • R$ 1.650,00</div>
+              </div>
+
+              <div class="app-stepper-preview">
+                <div class="app-stepper-title">Minhas Candidaturas • Status</div>
+                <div class="app-stepper-row">
+                  <div><div class="step-dot">✓</div>Enviado</div>
+                  <div><div class="step-dot">●</div>Em Análise</div>
+                  <div><div class="step-dot step-dot-pending">3</div>Entrevista</div>
+                  <div><div class="step-dot step-dot-pending">4</div>Resultado</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="app-bottom-nav">
+              <span>Início</span>
+              <span class="active">Mural</span>
+              <span>Candidaturas</span>
+              <span>Perfil</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PÁGINA 2: USER STORY ==================== -->
+  <section class="slide">
+    <div class="slide-header">
+      <div class="slide-header-left">
+        <span class="slide-kicker">Framework de Concepção • Etapa 1</span>
+        <h2 class="slide-title">User Story</h2>
+        <span class="slide-coherence">O conteúdo do framework deve estar coerente com o desenvolvimento das telas.</span>
+      </div>
+      <span class="slide-badge">Tema: Mercado de Trabalho</span>
+    </div>
+
+    <div class="us-grid">
+      <div class="us-left">
+        <div class="quote-card">
+          <div class="quote-label">Declaração Formal da User Story</div>
+          <p class="quote-text">
+            "Como <strong>Felipe (estudante em busca do primeiro estágio)</strong>,<br>
+            eu quero <strong>poder filtrar e me candidatar a vagas de estágio focadas no meu curso diretamente pelo aplicativo</strong>,<br>
+            para que eu <strong>consiga conquistar minha primeira experiência na área de forma rápida e segura, sem precisar gastar horas procurando em sites externos</strong>."
+          </p>
+        </div>
+
+        <div class="context-card">
+          <div class="card-heading">Contextualização e Proposta de Valor</div>
+          <p>
+            A funcionalidade integra o ecossistema móvel do Inatel ao <strong>Núcleo de Estágios e Serviços Profissionais (NESP)</strong>. Ao concentrar oportunidades homologadas com convênio institucional e compatíveis com a grade horária acadêmica, elimina-se a dispersão de anúncios em murais físicos e plataformas terceiras, garantindo segurança na vinculação automática da matrícula (566) e histórico via SIGA.
+          </p>
+        </div>
+      </div>
+
+      <div class="us-right">
+        <div class="persona-box">
+          <h3>Persona: Felipe Fróes Pereira</h3>
+          <p>
+            Estudante do 4º período de Engenharia de Software (GES), Matrícula 566. Busca o primeiro estágio técnico alinhado à sua grade e precisa de agilidade e transparência no retorno das empresas.
+          </p>
+        </div>
+
+        <div class="mapping-list">
+          <div class="mapping-item">
+            <strong>"Diretamente pelo aplicativo" &rarr; Tela 1 (Home):</strong><br>
+            Card em destaque <em>Mercado de Trabalho</em> integrado ao menu principal do estudante.
+          </div>
+          <div class="mapping-item">
+            <strong>"Filtrar vagas focadas no meu curso" &rarr; Tela 2 (Mural):</strong><br>
+            Busca por texto e chips ativos (<code>Estágio</code>, <code>GES</code>) com contagem dinâmica.
+          </div>
+          <div class="mapping-item">
+            <strong>"Forma rápida e segura" &rarr; Telas 3 e 4 (Detalhes e Modal):</strong><br>
+            Selos NESP/Inatel, currículo pré-carregado do perfil e envio vinculado ao SIGA.
+          </div>
+          <div class="mapping-item">
+            <strong>"Acompanhar experiência" &rarr; Tela 5 (Minhas Candidaturas):</strong><br>
+            Pipeline visual em 4 etapas (Enviado &rarr; Em Análise &rarr; Entrevista &rarr; Resultado).
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-footer">
+      <span>Instituto Nacional de Telecomunicações — Inatel | Felipe Fróes Pereira (Mat. 566)</span>
+      <span>Página 2 de 5</span>
+    </div>
+  </section>
+
+  <!-- ==================== PÁGINA 3: ANÁLISE DA TAREFA ==================== -->
+  <section class="slide">
+    <div class="slide-header">
+      <div class="slide-header-left">
+        <span class="slide-kicker">Framework de Concepção • Etapa 2</span>
+        <h2 class="slide-title">Análise da Tarefa</h2>
+        <span class="slide-coherence">O conteúdo do framework deve estar coerente com o desenvolvimento das telas.</span>
+      </div>
+      <span class="slide-badge">HTA — Hierarchical Task Analysis</span>
+    </div>
+
+    <div class="hta-goal-banner">
+      Objetivo Principal (0): Candidatar-se a uma vaga de estágio adequada ao perfil pelo App Inatel
+    </div>
+
+    <div class="hta-4cols">
+      <div class="hta-col">
+        <div class="hta-col-head">1. Acessar área de Carreiras</div>
+        <div class="hta-col-body">
+          <ul class="hta-steps">
+            <li><strong>1.1.</strong> Abrir o aplicativo Inatel no dispositivo móvel.</li>
+            <li><strong>1.2.</strong> Autenticar com a matrícula acadêmica (566).</li>
+            <li><strong>1.3.</strong> Tocar no card em destaque "Mercado de Trabalho".</li>
+          </ul>
+          <div class="hta-screen-tag">Tela 1: Home do Estudante</div>
+        </div>
+      </div>
+
+      <div class="hta-col">
+        <div class="hta-col-head">2. Buscar vagas adequadas</div>
+        <div class="hta-col-body">
+          <ul class="hta-steps">
+            <li><strong>2.1.</strong> Visualizar o mural geral de vagas conveniadas.</li>
+            <li><strong>2.2.</strong> Aplicar filtro "Estágio", curso "GES" ou busca por tecnologia.</li>
+            <li><strong>2.3.</strong> Abrir e ler bolsa, benefícios e requisitos da vaga.</li>
+          </ul>
+          <div class="hta-screen-tag">Telas 2 e 3: Mural &amp; Detalhes</div>
+        </div>
+      </div>
+
+      <div class="hta-col">
+        <div class="hta-col-head">3. Realizar a candidatura</div>
+        <div class="hta-col-body">
+          <ul class="hta-steps">
+            <li><strong>3.1.</strong> Tocar no botão fixo "Candidatar-se Agora".</li>
+            <li><strong>3.2.</strong> Selecionar o currículo salvo no perfil (ou enviar novo PDF).</li>
+            <li><strong>3.3.</strong> Confirmar o envio dos dados vinculados ao SIGA.</li>
+          </ul>
+          <div class="hta-screen-tag">Tela 4: Modal de Candidatura</div>
+        </div>
+      </div>
+
+      <div class="hta-col">
+        <div class="hta-col-head">4. Acompanhar o processo</div>
+        <div class="hta-col-body">
+          <ul class="hta-steps">
+            <li><strong>4.1.</strong> Navegar pela barra inferior ou feedback pós-envio.</li>
+            <li><strong>4.2.</strong> Acessar a aba "Minhas Candidaturas" (Em Andamento).</li>
+            <li><strong>4.3.</strong> Conferir o status atualizado no stepper de 4 estágios.</li>
+          </ul>
+          <div class="hta-screen-tag">Tela 5: Minhas Candidaturas</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hta-plan-banner">
+      <strong>Plano Formal da Tarefa:</strong> Executar a fase 1 para acessar o módulo de oportunidades. Em seguida, executar a fase 2 para filtrar e inspecionar vagas compatíveis com o curso. Caso os requisitos e a bolsa atendam ao perfil do estudante, executar a fase 3 para submissão imediata do currículo e dados do SIGA. Por fim, executar a fase 4 para monitorar o andamento e feedback da empresa parceira.
+    </div>
+
+    <div class="slide-footer">
+      <span>Instituto Nacional de Telecomunicações — Inatel | Felipe Fróes Pereira (Mat. 566)</span>
+      <span>Página 3 de 5</span>
+    </div>
+  </section>
+
+  <!-- ==================== PÁGINA 4: FLUXO DE INFORMAÇÃO (DIAGRAMA DE CLASSES) ==================== -->
+  <section class="slide">
+    <div class="slide-header">
+      <div class="slide-header-left">
+        <span class="slide-kicker">Framework de Concepção • Etapa 3</span>
+        <h2 class="slide-title">Fluxo de Informação (Diagrama de Classes)</h2>
+        <span class="slide-coherence">O conteúdo do framework deve estar coerente com o desenvolvimento das telas.</span>
+      </div>
+      <span class="slide-badge">UML &amp; Dinâmica de Interação</span>
+    </div>
+
+    <div class="uml-layout">
+      <div class="uml-diagram-box">
+        <svg class="uml-svg" viewBox="0 0 780 285" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#003865"/>
+              <stop offset="100%" stop-color="#005696"/>
+            </linearGradient>
+            <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+              <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.14"/>
+            </filter>
+          </defs>
+
+          <!-- ControladorCarreiras -->
+          <g transform="translate(10, 15)" filter="url(#shadow)">
+            <rect width="185" height="118" rx="4" fill="#FFFFFF" stroke="#003865" stroke-width="1.5"/>
+            <rect width="185" height="28" rx="4" fill="url(#headerGrad)"/>
+            <text x="92" y="12" fill="#BFDBFE" font-size="8" font-family="Inter" text-anchor="middle" font-weight="600">&laquo;controller&raquo;</text>
+            <text x="92" y="23" fill="#FFFFFF" font-size="9.5" font-family="Inter" text-anchor="middle" font-weight="800">ControladorCarreiras</text>
+            <text x="8" y="44" fill="#1E293B" font-size="7.5" font-family="JetBrains Mono">- filtroModalidade: String</text>
+            <text x="8" y="56" fill="#1E293B" font-size="7.5" font-family="JetBrains Mono">- filtroCurso: String</text>
+            <line x1="0" y1="64" x2="185" y2="64" stroke="#CBD5E1"/>
+            <text x="8" y="80" fill="#1E293B" font-size="7.5" font-family="JetBrains Mono">+ carregarMuralVagas(): List</text>
+            <text x="8" y="94" fill="#1E293B" font-size="7.5" font-family="JetBrains Mono">+ filtrarVagas(mod, curso)</text>
+            <text x="8" y="108" fill="#1E293B" font-size="7.5" font-family="JetBrains Mono">+ obterDetalhes(vagaId)</text>
+          </g>
+
+          <!-- EstudanteInatel -->
+          <g transform="translate(275, 15)" filter="url(#shadow)">
+            <rect width="190" height="118" rx="4" fill="#FFFFFF" stroke="#003865" stroke-width="1.5"/>
+            <rect width="190" height="28" rx="4" fill="url(#headerGrad)"/>
+            <text x="95" y="19" fill="#FFFFFF" font-size="10" font-family="Inter" text-anchor="middle" font-weight="800">EstudanteInatel</text>
+            <text x="8" y="44" fill="#1E293B" font-size="7.5" font-family="JetBrains Mono">- matricula: String (566)</text>
+            <text x="8" y="56" fill="#1E293B" font-size="7.5" font-family="JetBrains Mono">- nome: String ("Felipe Fróes")</text>
+            <text x="8" y="68" fill="#1E293B" font-size="7.5" font-family="JetBrains Mono">- curso: String | periodo: int</text>
+            <line x1="0" y1="74" x2="190" y2="74" stroke="#CBD5E1"/>
+            <text x="8" y="90" fill="#1E293B" font-size="7.5" font-family="JetBrains Mono">+ loginMatricula(s): bool</text>
+            <text x="8" y="104" fill="#1E293B" font-size="7.5" font-family="JetBrains Mono">+ verMinhasCandidaturas()</text>
+          </g>
+
+          <!-- CurriculoPerfil -->
+          <g transform="translate(275, 170)" filter="url(#shadow)">
+            <rect width="190" height="100" rx="4" fill="#FFFFFF" stroke="#003865" stroke-width="1.5"/>
+            <rect width="190" height="24" rx="4" fill="url(#headerGrad)"/>
+            <text x="95" y="16" fill="#FFFFFF" font-size="9.5" font-family="Inter" text-anchor="middle" font-weight="800">CurriculoPerfil</text>
+            <text x="8" y="40" fill="#1E293B" font-size="7.5" font-family="JetBrains Mono">- arquivoPdfUrl: String</text>
+            <text x="8" y="52" fill="#1E293B" font-size="7.5" font-family="JetBrains Mono">- skillsTecnicas: List</text>
+            <line x1="0" y1="60" x2="190" y2="60" stroke="#CBD5E1"/>
+            <text x="8" y="76" fill="#1E293B" font-size="7.5" font-family="JetBrains Mono">+ selecionarSalvo(): File</text>
+            <text x="8" y="90" fill="#1E293B" font-size="7.5" font-family="JetBrains Mono">+ validarDadosPerfil(): bool</text>
+          </g>
+
+          <!-- Candidatura -->
+          <g transform="translate(545, 15)" filter="url(#shadow)">
+            <rect width="220" height="118" rx="4" fill="#FFFFFF" stroke="#003865" stroke-width="1.5"/>
+            <rect width="220" height="28" rx="4" fill="url(#headerGrad)"/>
+            <text x="110" y="19" fill="#FFFFFF" font-size="10" font-family="Inter" text-anchor="middle" font-weight="800">Candidatura (Associação)</text>
+            <text x="8" y="44" fill="#1E293B" font-size="7.5" font-family="JetBrains Mono">- idCandidatura: UUID</text>
+            <text x="8" y="56" fill="#1E293B" font-size="7.5" font-family="JetBrains Mono">- dataEnvio: DateTime</text>
+            <text x="8" y="68" fill="#1E293B" font-size="7.5" font-family="JetBrains Mono">- statusProcesso: String</text>
+            <line x1="0" y1="74" x2="220" y2="74" stroke="#CBD5E1"/>
+            <text x="8" y="90" fill="#1E293B" font-size="7.5" font-family="JetBrains Mono">+ confirmarEnvio(cv): bool</text>
+            <text x="8" y="104" fill="#1E293B" font-size="7.5" font-family="JetBrains Mono">+ consultarStatus(): String</text>
+          </g>
+
+          <!-- VagaEstagio -->
+          <g transform="translate(545, 170)" filter="url(#shadow)">
+            <rect width="220" height="100" rx="4" fill="#FFFFFF" stroke="#003865" stroke-width="1.5"/>
+            <rect width="220" height="24" rx="4" fill="url(#headerGrad)"/>
+            <text x="110" y="16" fill="#FFFFFF" font-size="9.5" font-family="Inter" text-anchor="middle" font-weight="800">VagaEstagio</text>
+            <text x="8" y="40" fill="#1E293B" font-size="7.5" font-family="JetBrains Mono"># tituloVaga: String</text>
+            <text x="8" y="52" fill="#1E293B" font-size="7.5" font-family="JetBrains Mono"># cursoAlvo: String | bolsa: float</text>
+            <line x1="0" y1="60" x2="220" y2="60" stroke="#CBD5E1"/>
+            <text x="8" y="76" fill="#1E293B" font-size="7.5" font-family="JetBrains Mono">+ lerRequisitos(): String</text>
+            <text x="8" y="90" fill="#1E293B" font-size="7.5" font-family="JetBrains Mono">+ checarVagaAtiva(): bool</text>
+          </g>
+
+          <!-- Conexões -->
+          <line x1="195" y1="74" x2="275" y2="74" stroke="#003865" stroke-width="1.5"/>
+          <text x="235" y="66" font-size="7.5" font-family="Inter" fill="#003865" text-anchor="middle">autentica &gt;</text>
+          <text x="202" y="85" font-size="7" font-family="Inter" fill="#64748B">1</text>
+          <text x="256" y="85" font-size="7" font-family="Inter" fill="#64748B">1..*</text>
+
+          <line x1="370" y1="133" x2="370" y2="170" stroke="#003865" stroke-width="1.5"/>
+          <polygon points="370,133 366,140 370,147 374,140" fill="#003865"/>
+          <text x="380" y="153" font-size="7.5" font-family="Inter" fill="#64748B">1:1</text>
+
+          <line x1="465" y1="74" x2="545" y2="74" stroke="#003865" stroke-width="1.5"/>
+          <text x="505" y="66" font-size="7.5" font-family="Inter" fill="#003865" text-anchor="middle">realiza &gt;</text>
+          <text x="472" y="85" font-size="7" font-family="Inter" fill="#64748B">1</text>
+          <text x="526" y="85" font-size="7" font-family="Inter" fill="#64748B">0..*</text>
+
+          <line x1="655" y1="133" x2="655" y2="170" stroke="#003865" stroke-width="1.5"/>
+          <text x="662" y="153" font-size="7.5" font-family="Inter" fill="#003865">aplica para 1</text>
+        </svg>
+      </div>
+
+      <div class="flow-phases">
+        <div class="flow-card">
+          <div class="flow-card-title">Fase 1 — Acesso (Tela 1)</div>
+          O aluno entra autenticado (<span class="code-method">loginMatricula()</span>). Ao tocar em "Mercado de Trabalho", <span class="code-method">ControladorCarreiras.carregarMuralVagas()</span> popula as vagas vigentes.
+        </div>
+
+        <div class="flow-card">
+          <div class="flow-card-title">Fase 2 — Busca e Filtro (Telas 2 e 3)</div>
+          Os chips acionam <span class="code-method">filtrarVagas("Estágio", "GES")</span> sobre <span class="code-method">VagaEstagio</span>. Ao selecionar um card, <span class="code-method">lerRequisitos()</span> exibe bolsa e competências.
+        </div>
+
+        <div class="flow-card">
+          <div class="flow-card-title">Fase 3 — Candidatura (Tela 4)</div>
+          O modal recupera <span class="code-method">CurriculoPerfil.selecionarSalvo()</span> e dados do SIGA. Ao confirmar, cria <span class="code-method">Candidatura.confirmarEnvio(cv)</span> com status inicial "Em Análise".
+        </div>
+
+        <div class="flow-card">
+          <div class="flow-card-title">Fase 4 — Acompanhamento (Tela 5)</div>
+          Em "Minhas Candidaturas", <span class="code-method">verMinhasCandidaturas()</span> renderiza o stepper atualizado via <span class="code-method">consultarStatus()</span>.
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-footer">
+      <span>Instituto Nacional de Telecomunicações — Inatel | Felipe Fróes Pereira (Mat. 566)</span>
+      <span>Página 4 de 5</span>
+    </div>
+  </section>
+
+  <!-- ==================== PÁGINA 5: WIREFRAME ==================== -->
+  <section class="slide">
+    <div class="slide-header">
+      <div class="slide-header-left">
+        <span class="slide-kicker">Framework de Concepção • Etapa 4</span>
+        <h2 class="slide-title">Wireframe</h2>
+        <span class="slide-coherence">O conteúdo do framework deve estar coerente com o desenvolvimento das telas.</span>
+      </div>
+      <span class="slide-badge">5 Telas do Fluxo Ponta a Ponta</span>
+    </div>
+
+    <div class="wf-5cols">
+      <!-- Tela 1 -->
+      <div class="wf-phone">
+        <div class="wf-top"><span>☰ APP INATEL</span><span>🔔 👤</span></div>
+        <div class="wf-label">Tela 1: Home</div>
+        <div class="wf-box">
+          <strong>Felipe Fróes</strong><br>
+          GES • Matrícula: 566<br>
+          Notas • Horário • Financeiro
+        </div>
+        <div class="wf-box-highlight">
+          <strong>Mercado de Trabalho</strong> [NOVO]<br>
+          Vagas homologadas para o seu perfil em Software.
+          <div class="wf-cta">ACESSAR MURAL &rarr;</div>
+        </div>
+        <div class="wf-nav">
+          <span class="active">Início</span><span>Mural</span><span>Vagas</span><span>Perfil</span>
+        </div>
+      </div>
+
+      <!-- Tela 2 -->
+      <div class="wf-phone">
+        <div class="wf-top"><span>&larr; MURAL</span><span>🔍</span></div>
+        <div class="wf-label">Tela 2: Mural + Filtros</div>
+        <div class="wf-box">🔍 Buscar cargo/tech...</div>
+        <div class="wf-box" style="font-size: 6.3pt;">
+          [Estágio ✕] [GES ✕] [+ Filtros]
+        </div>
+        <div class="wf-box-highlight">
+          <strong>Estágio Dev Front-end</strong><br>
+          ICC • Inatel Selo ✓<br>
+          Bolsa: R$ 1.800,00
+          <div class="wf-cta-sec">VER DETALHES</div>
+        </div>
+        <div class="wf-nav">
+          <span>Início</span><span class="active">Mural</span><span>Vagas</span><span>Perfil</span>
+        </div>
+      </div>
+
+      <!-- Tela 3 -->
+      <div class="wf-phone">
+        <div class="wf-top"><span>&larr; VAGA</span><span>🔗</span></div>
+        <div class="wf-label">Tela 3: Detalhes da Vaga</div>
+        <div class="wf-box">
+          <strong>Estágio Dev Front-end</strong><br>
+          ICC • Convênio NESP Ativo ✓
+        </div>
+        <div class="wf-box">
+          <strong>Bolsa:</strong> R$ 1.800 + VT<br>
+          <strong>Requisitos:</strong> HTML5, CSS3, JS, React, IHC
+        </div>
+        <div class="wf-cta">CANDIDATAR-SE AGORA</div>
+        <div class="wf-nav">
+          <span>Início</span><span class="active">Mural</span><span>Vagas</span><span>Perfil</span>
+        </div>
+      </div>
+
+      <!-- Tela 4 -->
+      <div class="wf-phone">
+        <div class="wf-top"><span>CANDIDATURA</span><span>✕</span></div>
+        <div class="wf-label">Tela 4: Modal de Envio</div>
+        <div class="wf-box-highlight">
+          ● Curriculo_FelipeFroes_2026.pdf<br>
+          ○ Enviar novo arquivo PDF
+        </div>
+        <div class="wf-box">
+          <strong>SIGA:</strong> Matrícula 566 e histórico vinculados automaticamente.
+        </div>
+        <div class="wf-cta">CONFIRMAR ENVIO</div>
+        <div class="wf-cta-sec">CANCELAR</div>
+        <div class="wf-nav">
+          <span>Início</span><span class="active">Mural</span><span>Vagas</span><span>Perfil</span>
+        </div>
+      </div>
+
+      <!-- Tela 5 -->
+      <div class="wf-phone">
+        <div class="wf-top"><span>&larr; CANDIDATURAS</span><span>✓</span></div>
+        <div class="wf-label">Tela 5: Acompanhamento</div>
+        <div class="wf-box" style="font-size: 6.5pt;">
+          [EM ANDAMENTO] | [CONCLUÍDAS]
+        </div>
+        <div class="wf-box-highlight">
+          <strong>Estágio Dev Front-end</strong><br>
+          Enviado &rarr; <strong>Em Análise</strong> &rarr; Entrevista &rarr; Resultado
+        </div>
+        <div class="wf-box">
+          Atualização em tempo real após submissão.
+        </div>
+        <div class="wf-nav">
+          <span>Início</span><span>Mural</span><span class="active">Vagas</span><span>Perfil</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ihc-strip">
+      <div class="ihc-pill">
+        <strong>Identidade Visual Inatel</strong>
+        Paleta institucional (#003865 / #005696), tipografia limpa e selos NESP.
+      </div>
+      <div class="ihc-pill">
+        <strong>Ergonomia &amp; Lei de Fitts</strong>
+        Alvos de toque &ge; 44px e CTAs principais na área do polegar.
+      </div>
+      <div class="ihc-pill">
+        <strong>Feedback do Sistema</strong>
+        Loading assíncrono, toast de confirmação e stepper de 4 etapas.
+      </div>
+      <div class="ihc-pill">
+        <strong>Prevenção de Erros</strong>
+        Modal de revisão com currículo salvo e vínculo automático ao SIGA.
+      </div>
+    </div>
+
+    <div class="slide-footer">
+      <span>Instituto Nacional de Telecomunicações — Inatel | Felipe Fróes Pereira (Mat. 566)</span>
+      <span>Página 5 de 5</span>
+    </div>
+  </section>
+
+</body>
+</html>
